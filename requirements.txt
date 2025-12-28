@@ -1,0 +1,43 @@
+# Core ML and data science
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+scipy>=1.10.0
+
+# Medical signals and time series
+mne>=1.4.0
+wfdb>=4.1.0
+pyts>=0.12.0
+sktime>=0.20.0
+
+# Visualization and plotting
+matplotlib>=3.7.0
+plotly>=5.15.0
+seaborn>=0.12.0
+
+# Configuration and utilities
+omegaconf>=2.3.0
+pyyaml>=6.0
+tqdm>=4.65.0
+hydra-core>=1.3.0
+
+# Model interpretation and uncertainty
+shap>=0.42.0
+captum>=0.6.0
+
+# Web demo
+streamlit>=1.25.0
+gradio>=3.40.0
+
+# Development and testing
+pytest>=7.4.0
+black>=23.0.0
+ruff>=0.0.280
+mypy>=1.5.0
+
+# Optional: Advanced models
+transformers>=4.30.0
+datasets>=2.14.0

@@ -1,0 +1,46 @@
+# Default configuration for sleep quality analysis
+defaults:
+  - _self_
+
+# Data configuration
+data:
+  n_samples: 1000
+  test_size: 0.2
+  val_size: 0.2
+  random_seed: 42
+  noise_level: 0.1
+
+# Model configuration
+model:
+  name: "ensemble"  # Options: linear, rf, cnn, lstm, transformer, ensemble
+  input_dim: 5
+  hidden_dim: 64
+  num_layers: 2
+  dropout: 0.1
+  learning_rate: 0.001
+  batch_size: 32
+
+# Training configuration
+training:
+  epochs: 100
+  early_stopping_patience: 10
+  save_best: true
+  device: "auto"  # auto, cpu, cuda, mps
+
+# Evaluation configuration
+evaluation:
+  metrics: ["mae", "rmse", "r2", "calibration"]
+  uncertainty: true
+  explainability: true
+
+# Logging configuration
+logging:
+  level: "INFO"
+  log_dir: "logs"
+  use_tensorboard: false
+  use_wandb: false
+
+# Demo configuration
+demo:
+  title: "Sleep Quality Analysis Demo"
+  description: "Interactive demo for sleep quality prediction using ML models"
